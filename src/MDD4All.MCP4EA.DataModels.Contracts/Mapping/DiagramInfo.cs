@@ -8,6 +8,8 @@ namespace MDD4All.MCP4EA.DataModels.Contracts.Mapping
 
         public string Name { get; set; } = string.Empty;
 
+        public string Notes { get; set; } = string.Empty;
+
         public string DiagramType { get; set; } = string.Empty;
 
         public string ParentPackageGuid { get; set; } = string.Empty;

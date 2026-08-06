@@ -4,5 +4,7 @@ namespace MDD4All.MCP4EA.DataModels.Contracts.Mapping
     public class DiagramLinkInfo
     {
         public string ConnectorGuid { get; set; } = string.Empty;
+
+        public bool Hidden { get; set; }
     }
 }
