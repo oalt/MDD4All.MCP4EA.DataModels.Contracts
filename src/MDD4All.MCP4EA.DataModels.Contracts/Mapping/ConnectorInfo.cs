@@ -10,6 +10,10 @@ namespace MDD4All.MCP4EA.DataModels.Contracts.Mapping
 
         public string Name { get; set; } = string.Empty;
 
+        // Role at the Client (source) end, e.g. the owning property name in navigable ownership
+        // connectors such as Aggregation/Composition.
+        public string SourceRole { get; set; } = string.Empty;
+
         public string SourceElementGuid { get; set; } = string.Empty;
 
         public string TargetElementGuid { get; set; } = string.Empty;

@@ -20,6 +20,11 @@ namespace MDD4All.MCP4EA.DataModels.Contracts.Mapping
 
         public List<ChildReference> ChildElements { get; set; } = new List<ChildReference>();
 
+        // Elements embedded within this element (e.g. Ports, Pins on an Activity/Part) - kept
+        // separate from ChildElements since Enterprise Architect itself distinguishes them from
+        // regular nested children.
+        public List<ChildReference> EmbeddedElements { get; set; } = new List<ChildReference>();
+
         public List<AttributeInfo> Attributes { get; set; } = new List<AttributeInfo>();
 
         public List<OperationInfo> Operations { get; set; } = new List<OperationInfo>();
