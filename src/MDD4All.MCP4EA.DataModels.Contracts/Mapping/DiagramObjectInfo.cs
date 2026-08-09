@@ -12,5 +12,8 @@ namespace MDD4All.MCP4EA.DataModels.Contracts.Mapping
         public double Width { get; set; }
 
         public double Height { get; set; }
+
+        // Display/tab order of this element among its siblings on the diagram.
+        public int Sequence { get; set; }
     }
 }

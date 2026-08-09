@@ -6,6 +6,10 @@ namespace MDD4All.MCP4EA.DataModels.Contracts.Mapping
     {
         public string Guid { get; set; } = string.Empty;
 
+        // Enterprise Architect's internal numeric ID, needed to set the ClassifierID of other
+        // elements (e.g. an Attribute, Parameter or Port/Part typed by this element).
+        public int ElementId { get; set; }
+
         public string Name { get; set; } = string.Empty;
 
         public string Type { get; set; } = string.Empty;
@@ -13,6 +17,14 @@ namespace MDD4All.MCP4EA.DataModels.Contracts.Mapping
         public string? Stereotype { get; set; }
 
         public string Notes { get; set; } = string.Empty;
+
+        // Element ID of the classifying element (e.g. for a typed Port/Part), 0 if unset.
+        public int ClassifierId { get; set; }
+
+        // Element ID of the nesting parent element, 0 when this element sits directly under a
+        // package (ParentPackageGuid) rather than nested inside another element. Needed to
+        // re-nest an existing element via update_element's parentId, mirroring ClassifierId.
+        public int ParentId { get; set; }
 
         public string? ParentPackageGuid { get; set; }
 

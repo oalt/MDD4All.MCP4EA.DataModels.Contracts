@@ -18,6 +18,8 @@ namespace MDD4All.MCP4EA.DataModels.Contracts.Mapping
 
         public string Direction { get; set; } = string.Empty;
 
+        public List<TaggedValueInfo> TaggedValues { get; set; } = new List<TaggedValueInfo>();
+
         // Diagrams on which this connector is displayed as a DiagramLink;
         // symmetric to ElementInfo.UsedInDiagrams, can be empty.
         public List<ChildReference> ShownOnDiagrams { get; set; } = new List<ChildReference>();

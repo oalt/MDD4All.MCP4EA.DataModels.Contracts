@@ -9,6 +9,11 @@ namespace MDD4All.MCP4EA.DataModels.Contracts.Requests
 
         public string? ReturnType { get; set; }
 
+        public string? Stereotype { get; set; }
+
+        // Element ID (as a string, matching EA's own Method.ClassifierID), or omit to leave unchanged.
+        public string? ClassifierId { get; set; }
+
         public List<OperationParameterInfo>? Parameters { get; set; }
     }
 }
