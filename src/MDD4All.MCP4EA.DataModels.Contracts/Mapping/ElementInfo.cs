@@ -26,6 +26,11 @@ namespace MDD4All.MCP4EA.DataModels.Contracts.Mapping
         // re-nest an existing element via update_element's parentId, mirroring ClassifierId.
         public int ParentId { get; set; }
 
+        // Numeric subtype qualifying Type, meaning depends on Type - e.g. for StateNode
+        // 100 = ActivityInitial, 101 = ActivityFinal; for Class 1 = Parameterised, 2 = Instantiated,
+        // 3 = Both; 0 is the default/unset value for most types.
+        public int SubType { get; set; }
+
         public string? ParentPackageGuid { get; set; }
 
         public string? ParentElementGuid { get; set; }
@@ -42,6 +47,10 @@ namespace MDD4All.MCP4EA.DataModels.Contracts.Mapping
         public List<OperationInfo> Operations { get; set; } = new List<OperationInfo>();
 
         public List<TaggedValueInfo> TaggedValues { get; set; } = new List<TaggedValueInfo>();
+
+        // Object elements (Type = "Object") carry their instance data as RunState variables
+        // rather than as Attributes - see ElementManipulationExtensions.SetRunStateValue.
+        public List<RunStateInfo> RunStates { get; set; } = new List<RunStateInfo>();
 
         public List<ConnectorReference> Connectors { get; set; } = new List<ConnectorReference>();
 
