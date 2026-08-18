@@ -16,5 +16,7 @@ namespace MDD4All.MCP4EA.DataModels.Contracts.Mapping
         public string Cardinality { get; set; } = string.Empty;
 
         public string Visibility { get; set; } = string.Empty;
+
+        public string Navigable { get; set; } = string.Empty;
     }
 }
