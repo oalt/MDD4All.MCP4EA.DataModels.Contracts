@@ -15,5 +15,14 @@ namespace MDD4All.MCP4EA.DataModels.Contracts.Mapping
 
         // Display/tab order of this element among its siblings on the diagram.
         public int Sequence { get; set; }
+
+        // Offset (OX/OY) and size (CX/CY) of the element's label, e.g. of a Port; 0 if not stored.
+        public int LabelOffsetX { get; set; }
+
+        public int LabelOffsetY { get; set; }
+
+        public int LabelWidth { get; set; }
+
+        public int LabelHeight { get; set; }
     }
 }

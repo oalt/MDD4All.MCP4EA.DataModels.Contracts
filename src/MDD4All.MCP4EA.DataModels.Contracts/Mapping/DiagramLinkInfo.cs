@@ -14,5 +14,11 @@ namespace MDD4All.MCP4EA.DataModels.Contracts.Mapping
         public string Style { get; set; } = string.Empty;
 
         public int InstanceId { get; set; }
+
+        // Line color as #RRGGBB (null if the link uses the default color) and line width (null
+        // if not set), read from the Color and LWidth keys of Style.
+        public string? LineColor { get; set; }
+
+        public int? LineWidth { get; set; }
     }
 }

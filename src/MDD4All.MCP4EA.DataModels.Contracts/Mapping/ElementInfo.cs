@@ -21,6 +21,11 @@ namespace MDD4All.MCP4EA.DataModels.Contracts.Mapping
         // Element ID of the classifying element (e.g. for a typed Port/Part), 0 if unset.
         public int ClassifierId { get; set; }
 
+        // Element ID of the type of a Port, ActionPin or ActivityParameter (EA's PropertyType, the
+        // "Type" field of the element's properties dialog), 0 if unset. For these embedded
+        // elements the type lives here, not in ClassifierId.
+        public int PropertyType { get; set; }
+
         // Element ID of the nesting parent element, 0 when this element sits directly under a
         // package (ParentPackageGuid) rather than nested inside another element. Needed to
         // re-nest an existing element via update_element's parentId, mirroring ClassifierId.

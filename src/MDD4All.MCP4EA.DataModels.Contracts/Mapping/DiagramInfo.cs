@@ -14,6 +14,9 @@ namespace MDD4All.MCP4EA.DataModels.Contracts.Mapping
 
         public string DiagramType { get; set; } = string.Empty;
 
+        // EA's StyleEx of the diagram; for diagrams of an MDG technology it contains MDGDgm="<Technology>::<Diagram type>";.
+        public string StyleEx { get; set; } = string.Empty;
+
         public string ParentPackageGuid { get; set; } = string.Empty;
 
         public List<DiagramObjectInfo> Objects { get; set; } = new List<DiagramObjectInfo>();
