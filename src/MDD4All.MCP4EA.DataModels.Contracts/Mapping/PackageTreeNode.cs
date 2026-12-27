@@ -16,5 +16,11 @@ namespace MDD4All.MCP4EA.DataModels.Contracts.Mapping
         public List<ElementTreeNode> Elements { get; set; } = new List<ElementTreeNode>();
 
         public List<ChildReference> Diagrams { get; set; } = new List<ChildReference>();
+
+        // Connectors of the package itself, only filled if connectors are requested.
+        public List<ConnectorReference> Connectors { get; set; } = new List<ConnectorReference>();
+
+        // True for a package below the maximum depth, whose content has not been loaded. Null otherwise.
+        public bool? ContentOmitted { get; set; }
     }
 }
